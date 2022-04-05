@@ -7,7 +7,7 @@
 username,password
 ```
 #### Response
--success
+- success
 ```
 {
     "status": 0,
